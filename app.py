@@ -457,14 +457,6 @@ def main():
                         )
                         st.plotly_chart(fig, use_container_width=True)
                         
-                        # Confidence distribution
-                        fig = px.histogram(
-                            df[df["Confidence"] > 0],
-                            x="Confidence",
-                            title="Confidence Score Distribution",
-                            nbins=20
-                        )
-                        st.plotly_chart(fig, use_container_width=True)
     
     with tab3:
         st.subheader("Model Performance & Analytics")
